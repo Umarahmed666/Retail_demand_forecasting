@@ -1,0 +1,7 @@
+```text id="pjlwmn"
+__pycache__/
+*.pyc
+.env
+venv/
+.streamlit/
+```
